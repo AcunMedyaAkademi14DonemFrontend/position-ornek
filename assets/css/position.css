@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+header {
+  background-color: lightseagreen;
+  padding: 20px;
+  text-align: center;
+  color: #FFF;
+
+  position: sticky;
+  top: 0;
+  z-index: 1;
+
+  margin-bottom: 10px;
+}
+
+.container {
+  max-width: 1440px;
+  margin-inline: auto;
+  background-color: lightskyblue;
+  height: 1500px;
+  padding: 10px;
+  /* position: relative; */
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: lightsalmon;
+  position: relative;
+
+  /* 
+  relative'i gördüğü zaman bu elementin ya da bu div'in içinde
+  position absolute ile istediğim koyerde konumlandırabilirim. 
+  */
+}
+
+.sale-info {
+  background-color: red;
+  color: white;
+  position: absolute;
+  /* position: absolute; verdiğim zaman ilgili element ya da item'ı
+  artık sayfada istediğim yerde konumlandırabilirim. Nerede konumlandırmak
+  istersem o kapsayıcıya mutlaka relative vermem gerekir. */
+  top: 10px;
+  right: 10px;
+  padding: 5px;
+}
+
+.fixed-button {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+}
